@@ -245,3 +245,52 @@ if (contactForm) {
 
   contactReset?.addEventListener('click', resetContactForm);
 }
+
+const testimonialCarousel = document.querySelector('[data-testimonial-carousel]');
+
+if (testimonialCarousel) {
+  const testimonialItems = Array.from(testimonialCarousel.querySelectorAll('.carousel-item'));
+  const testimonialIndicators = Array.from(testimonialCarousel.querySelectorAll('.carousel-indicators [data-bs-slide-to]'));
+  const testimonialCount = testimonialItems.length;
+  let testimonialIndex = 0;
+  let testimonialTimer;
+
+  function updateTestimonials() {
+    testimonialItems.forEach((item, index) => {
+      item.classList.toggle('active', index === testimonialIndex);
+    });
+
+    testimonialIndicators.forEach((indicator, index) => {
+      indicator.classList.toggle('active', index === testimonialIndex);
+      indicator.setAttribute('aria-current', index === testimonialIndex ? 'true' : 'false');
+    });
+  }
+
+  function goToTestimonial(index) {
+    testimonialIndex = (index + testimonialCount) % testimonialCount;
+    updateTestimonials();
+  }
+
+  function startTestimonialAutoplay() {
+    stopTestimonialAutoplay();
+    testimonialTimer = window.setInterval(() => goToTestimonial(testimonialIndex + 1), 6000);
+  }
+
+  function stopTestimonialAutoplay() {
+    if (testimonialTimer) {
+      window.clearInterval(testimonialTimer);
+    }
+  }
+
+  testimonialIndicators.forEach((indicator, index) => {
+    indicator.addEventListener('click', () => goToTestimonial(index));
+  });
+
+  testimonialCarousel.addEventListener('mouseenter', stopTestimonialAutoplay);
+  testimonialCarousel.addEventListener('mouseleave', startTestimonialAutoplay);
+  testimonialCarousel.addEventListener('focusin', stopTestimonialAutoplay);
+  testimonialCarousel.addEventListener('focusout', startTestimonialAutoplay);
+
+  updateTestimonials();
+  startTestimonialAutoplay();
+}
