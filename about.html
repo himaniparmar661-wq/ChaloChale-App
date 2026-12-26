@@ -1,59 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>chalo-chale app</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <style>
-        .logo{
-            height: 80px;
-            width: 100px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about ChaloChale, our mission, values, and the team making travel simple and memorable.">
+  <meta name="theme-color" content="#0f766e">
+  <title>About Us | ChaloChale</title>
+  <link rel="stylesheet" href="CSS/index.css">
+  <link rel="stylesheet" href="CSS/about.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 </head>
 <body>
-    <div class="container-fluid">
-        <div class="row">
-            <div class="col-md-12">
-              <nav class="navbar navbar-expand-lg navbar-light bg-secondary">
-                            <div class="container-fluid">
-                                <img class="logo" src="./image/logo.png" alt="app-logo">
-                                 <a class="navbar-brand" href="#">ChaloChale</a>
-                                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
-                                <span class="navbar-toggler-icon"></span>
-                                </button>
-                            <div class="collapse navbar-collapse" id="navbarScroll">
-                                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
-                                  <li class="nav-item">
-                                     <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-                                 </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="destinations.html">destinations</a>
-                                 </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="packages.html">packages</a>
-                                </li>
-                                <li class="nav-item">
-                                     <a class="nav-link" href="booking.html">booking</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="contact.html">contact</a>
-                                </li>
-                                </ul>
-                                <a href="SignUp.html" class="btn btn-warning ms-lg-3">SignUp</a>
-                                <a href="login.html" class="btn btn-warning ms-lg-3">Login</a>
-                            <form class="d-flex" role="search">
-                             <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-                            <button class="btn btn-outline-success" type="submit">Search</button>
-                        </form>
-                        </div>
-                        </div>
-                </nav>
-            </div>
-        </div>
-    </div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ChaloChale home">
+        <img class="brand-logo" src="./image/logo.png" alt="">
+        <span class="brand-name">Chalo<span>Chale</span></span>
+      </a>
 
-     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-extra">
+          <form class="search-form" role="search" action="destinations.html" method="get">
+            <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="auth-actions">
+            <a class="btn btn-secondary" href="login.html">Login</a>
+            <a class="btn btn-primary" href="SignUp.html">Sign Up</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="about-hero" aria-label="About ChaloChale">
+      <div class="container about-hero-content">
+        <h1>About ChaloChale</h1>
+        <p>Your trusted partner in exploring the beauty of the world and creating lifelong memories.</p>
+      </div>
+      <svg class="about-hero-mountains" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path d="M0 220V150l160-90 140 80 120-110 180 120 160-70 180 90 140-60 260 110v60H0Z" fill="#0b1220"></path>
+      </svg>
+    </section>
+
+    <section class="section about-story">
+      <div class="container about-split">
+        <div class="about-copy">
+          <p class="eyebrow">Our story</p>
+          <h2>Redefining the Way You Travel</h2>
+          <p class="about-text">ChaloChale began with a simple idea: travel should feel exciting, effortless, and personal. We combine carefully chosen destinations, transparent packages, and real human support so every trip is planned with clarity and confidence.</p>
+          <p class="about-text">Our mission is to make travel accessible, authentic, and customer-focused. From weekend getaways to once-in-a-lifetime journeys, we help travelers discover places that feel meaningful and memories that last forever.</p>
+        </div>
+
+        <div class="about-photo-card">
+          <img src="./image/travel2.jpeg" alt="Travel flat-lay with map, camera, and passport">
+          <span class="about-photo-badge">Passion led us here</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-band" aria-label="Mission and vision">
+      <div class="container">
+        <div class="about-mission-grid">
+          <article class="mission-card">
+            <span class="mission-icon" aria-hidden="true"><i class="bi bi-bullseye"></i></span>
+            <h3>Our Mission</h3>
+            <p>To make travel simple, transparent, and joyful by connecting people with authentic experiences and dependable service.</p>
+          </article>
+          <article class="mission-card">
+            <span class="mission-icon" aria-hidden="true"><i class="bi bi-eye"></i></span>
+            <h3>Our Vision</h3>
+            <p>To become India’s most trusted travel companion for memorable journeys, thoughtful planning, and lifelong stories.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Why choose us</p>
+          <h2>Why Choose ChaloChale?</h2>
+        </div>
+
+        <div class="about-grid-4">
+          <article class="about-card">
+            <span class="about-card-icon" aria-hidden="true"><i class="bi bi-cash-coin"></i></span>
+            <h3>Best Price Guarantee</h3>
+            <p>Competitive pricing with clear inclusions, so you know exactly what you are paying for.</p>
+          </article>
+          <article class="about-card">
+            <span class="about-card-icon" aria-hidden="true"><i class="bi bi-headset"></i></span>
+            <h3>24/7 Customer Support</h3>
+            <p>Real help from real people before, during, and after your trip.</p>
+          </article>
+          <article class="about-card">
+            <span class="about-card-icon" aria-hidden="true"><i class="bi bi-compass"></i></span>
+            <h3>Handpicked Experiences</h3>
+            <p>Curated destinations, stays, and activities chosen for quality and value.</p>
+          </article>
+          <article class="about-card">
+            <span class="about-card-icon" aria-hidden="true"><i class="bi bi-shield-check"></i></span>
+            <h3>Trusted &amp; Secure</h3>
+            <p>Verified partners, safe booking practices, and transparent policies you can rely on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-team-section">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Our people</p>
+          <h2>Meet the Team</h2>
+        </div>
+
+        <div class="about-grid-4 team-grid">
+          <article class="team-card">
+            <img src="image/person2.jpg" alt="">
+            <div class="team-info">
+              <h3>Ananya Sharma</h3>
+              <p>Founder &amp; Chief Executive Officer</p>
+              <div class="team-social">
+                <a href="#" aria-label="Ananya Sharma LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Ananya Sharma Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="image/person3.jpg" alt="">
+            <div class="team-info">
+              <h3>Rahul Verma</h3>
+              <p>Travel Operations Manager</p>
+              <div class="team-social">
+                <a href="#" aria-label="Rahul Verma LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Rahul Verma Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="image/person1.jpg" alt="">
+            <div class="team-info">
+              <h3>Priya Mehta</h3>
+              <p>Customer Experience Manager</p>
+              <div class="team-social">
+                <a href="#" aria-label="Priya Mehta LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Priya Mehta Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="image/person4.jpg" alt="">
+            <div class="team-info">
+              <h3>Karan Malhotra</h3>
+              <p>Senior Travel Consultant</p>
+              <div class="team-social">
+                <a href="#" aria-label="Karan Malhotra LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" aria-label="Karan Malhotra Twitter"><i class="bi bi-twitter-x"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter-section">
+      <div class="container">
+        <div class="newsletter-card">
+          <div class="newsletter-thumb">
+            <img src="./image/goa.jpeg" alt="Travel inspiration thumbnail">
+          </div>
+          <div class="newsletter-content">
+            <h2>Get Travel Inspiration &amp; Exclusive Deals</h2>
+            <p>Join our newsletter for destination ideas, seasonal offers, and trip planning tips.</p>
+            <form class="newsletter-form" id="newsletterForm" novalidate>
+              <input type="email" name="email" placeholder="Enter your email address" aria-label="Email address" required>
+              <button class="btn btn-primary" type="submit" id="newsletterSubmit">Subscribe Now</button>
+            </form>
+            <p class="newsletter-message" id="newsletterMessage" hidden></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="footer-logo" href="index.html">
+            <img src="image/logo.png" alt="ChaloChale logo">
+            <span>ChaloChale</span>
+          </a>
+          <p class="footer-tagline">Your trusted travel companion for memorable trips across India.</p>
+          <div class="social-links">
+            <a class="social-btn" href="#" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+            <a class="social-btn" href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a class="social-btn" href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a class="social-btn" href="#" aria-label="Twitter/X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Tour Packages</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Top Destinations</h3>
+          <ul class="footer-links">
+            <li><a href="destinations.html">Goa</a></li>
+            <li><a href="destinations.html">Manali</a></li>
+            <li><a href="destinations.html">Agra</a></li>
+            <li><a href="destinations.html">Jaipur</a></li>
+            <li><a href="destinations.html">Kerala</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Support</h3>
+          <ul class="footer-links">
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Booking Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3 class="footer-title">Contact Us</h3>
+          <ul class="footer-links footer-contact">
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:info@chalochale.com">info@chalochale.com</a></li>
+            <li><span>123 Travel Street, Ahmedabad, Gujarat, India</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-divider">
+
+      <div class="footer-bottom">
+        <p>© 2026 ChaloChale. All rights reserved.</p>
+        <p>Made with <span class="heart">♥</span> for travelers</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="JS/script.js" defer></script>
 </body>
 </html>

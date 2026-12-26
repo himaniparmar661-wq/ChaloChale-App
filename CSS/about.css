@@ -1,0 +1,394 @@
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  min-height: clamp(460px, 58vw, 640px);
+  color: #ffffff;
+  background-color: #0b1220;
+  background-image: linear-gradient(90deg, rgba(8, 20, 24, 0.82) 0%, rgba(8, 20, 24, 0.48) 52%, rgba(8, 20, 24, 0.22) 100%), url("../image/travel1.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  padding-block: clamp(84px, 11vw, 140px);
+}
+
+.about-hero h1 {
+  max-width: 720px;
+  margin: 0 0 16px;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  line-height: 1.02;
+  letter-spacing: -0.055em;
+}
+
+.about-hero p {
+  max-width: 620px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+.about-hero-mountains {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: clamp(96px, 15vw, 190px);
+}
+
+.about-story .about-split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(32px, 6vw, 76px);
+  align-items: center;
+}
+
+.about-copy h2 {
+  margin: 0 0 18px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+
+.about-text {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.about-text:last-child {
+  margin-bottom: 0;
+}
+
+.about-photo-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  aspect-ratio: 4 / 3;
+}
+
+.about-photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-photo-badge {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  left: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  backdrop-filter: blur(10px);
+}
+
+.about-band {
+  background: #eef2f7;
+}
+
+.about-band .container {
+  padding-block: clamp(52px, 7vw, 86px);
+}
+
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.mission-card {
+  padding: clamp(30px, 5vw, 52px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.07);
+  text-align: center;
+}
+
+.mission-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 18px;
+  border-radius: 18px;
+  background: rgba(15, 118, 110, 0.1);
+  color: var(--primary);
+  font-size: 1.55rem;
+}
+
+.mission-card h3 {
+  margin: 0 0 12px;
+  font-size: clamp(1.35rem, 2.4vw, 1.8rem);
+  letter-spacing: -0.03em;
+}
+
+.mission-card p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.about-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-card,
+.team-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 14px 34px rgba(15, 23, 42, 0.07);
+  overflow: hidden;
+}
+
+.about-card {
+  padding: 30px 26px;
+}
+
+.about-card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 18px;
+  border-radius: 16px;
+  background: rgba(15, 118, 110, 0.1);
+  color: var(--primary);
+  font-size: 1.45rem;
+}
+
+.about-card h3,
+.team-info h3 {
+  margin: 0 0 10px;
+  font-size: 1.08rem;
+  letter-spacing: -0.02em;
+}
+
+.about-card p,
+.team-info p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.team-photo {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1 / 1;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.24), transparent 34%),
+    linear-gradient(135deg, var(--primary), #14b8a6 58%, #0f766e);
+  color: #ffffff;
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  font-weight: 850;
+  letter-spacing: 0.04em;
+}
+
+.team-info {
+  padding: 22px 18px 26px;
+  text-align: center;
+}
+
+.team-info p {
+  margin-bottom: 16px;
+  font-size: 0.86rem;
+}
+
+.team-social {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.team-social a {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--muted);
+  text-decoration: none;
+  transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.team-social a:hover {
+  transform: translateY(-2px);
+  border-color: var(--primary);
+  background: rgba(15, 118, 110, 0.08);
+  color: var(--primary);
+}
+
+.newsletter-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 5vw, 56px);
+  overflow: hidden;
+  padding: clamp(30px, 5vw, 58px);
+  border-radius: calc(var(--radius) + 8px);
+  background: #0f172a;
+  color: #ffffff;
+  box-shadow: var(--shadow);
+}
+
+.newsletter-card::before {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(20, 184, 166, 0.28), transparent 34%),
+    radial-gradient(circle at 10% 90%, rgba(245, 158, 11, 0.16), transparent 30%);
+  content: "";
+  pointer-events: none;
+}
+
+.newsletter-thumb {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  width: clamp(130px, 18vw, 200px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+.newsletter-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.newsletter-content {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 auto;
+}
+
+.newsletter-content h2 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+}
+
+.newsletter-content p {
+  margin: 0 0 22px;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 12px;
+}
+
+.newsletter-form input {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.newsletter-form input::placeholder {
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.newsletter-form input:focus {
+  outline: 3px solid rgba(20, 184, 166, 0.35);
+  outline-offset: 2px;
+}
+
+.newsletter-form .btn {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.newsletter-message {
+  margin: 14px 0 0;
+  color: #bbf7d0;
+  font-weight: 700;
+}
+
+@media (max-width: 1024px) {
+  .about-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .about-story .about-split {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo-card {
+    max-width: 560px;
+  }
+
+  .newsletter-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .newsletter-content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-hero {
+    min-height: 460px;
+  }
+
+  .about-hero-mountains {
+    height: 110px;
+  }
+
+  .about-grid-4,
+  .about-mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-card,
+  .team-card {
+    max-width: 460px;
+    margin-inline: auto;
+    width: 100%;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+  }
+
+  .newsletter-form .btn {
+    width: 100%;
+  }
+}

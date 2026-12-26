@@ -294,3 +294,29 @@ if (testimonialCarousel) {
   updateTestimonials();
   startTestimonialAutoplay();
 }
+
+const newsletterForm = document.getElementById('newsletterForm');
+
+if (newsletterForm) {
+  const newsletterSubmit = document.getElementById('newsletterSubmit');
+  const newsletterMessage = document.getElementById('newsletterMessage');
+
+  newsletterForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    const email = String(new FormData(newsletterForm).get('email') || '').trim();
+
+    if (!email) {
+      newsletterMessage.textContent = 'Please enter a valid email address.';
+      newsletterMessage.hidden = false;
+      newsletterForm.querySelector('input')?.focus();
+      return;
+    }
+
+    newsletterMessage.textContent = 'Thanks for subscribing! Check your inbox for travel inspiration.';
+    newsletterMessage.hidden = false;
+    newsletterSubmit.disabled = true;
+    newsletterSubmit.textContent = 'Subscribed';
+    newsletterForm.reset();
+  });
+}
