@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore top travel destinations in India with ChaloChale, including Goa, Manali, and Agra.">
+  <meta name="theme-color" content="#0f766e">
+  <title>Destinations | ChaloChale</title>
+  <link rel="stylesheet" href="CSS/destinations.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ChaloChale home">
+        <img class="brand-logo" src="./image/logo.png" alt="">
+        <span class="brand-name">Chalo<span>Chale</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html" class="active" aria-current="page">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-extra">
+          <form class="search-form" role="search" action="destinations.html" method="get">
+            <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="auth-actions">
+            <a class="btn btn-secondary" href="login.html">Login</a>
+            <a class="btn btn-primary" href="SignUp.html">Sign Up</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="destinationsTitle">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="./travelapp.webp" alt="">
+      </div>
+      <div class="page-hero-shade" aria-hidden="true"></div>
+      <div class="container page-hero-content">
+        <p class="eyebrow">Explore India</p>
+        <h1 id="destinationsTitle">Top Destinations</h1>
+        <p class="page-hero-text">From beach escapes to mountain adventures and heritage cities, find your next trip with ChaloChale.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="packages.html">View Packages</a>
+          <a class="btn btn-outline-light" href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section destinations-section" aria-labelledby="popularDestinationsTitle">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Handpicked places</p>
+          <h2 id="popularDestinationsTitle">Popular Destinations</h2>
+          <p class="section-subtitle">Choose a destination and explore packages, stays, and travel support.</p>
+        </div>
+
+        <div class="destination-grid">
+          <article class="travel-card destination-card">
+            <div class="destination-image">
+              <img src="./image/goa.jpeg" alt="Goa beach destination">
+              <span class="destination-badge">Beach</span>
+            </div>
+            <div class="card-content">
+              <div class="destination-meta">
+                <span>Best time: Nov – Feb</span>
+                <span>3–5 days</span>
+              </div>
+              <h3>Goa</h3>
+              <p>Enjoy beaches, markets, water sports, and nightlife with affordable packages.</p>
+              <a class="card-link" href="packages.html">View Packages <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="travel-card destination-card">
+            <div class="destination-image">
+              <img src="./image/manali.jpg" alt="Manali mountain destination">
+              <span class="destination-badge">Adventure</span>
+            </div>
+            <div class="card-content">
+              <div class="destination-meta">
+                <span>Best time: Oct – Jun</span>
+                <span>4–6 days</span>
+              </div>
+              <h3>Manali</h3>
+              <p>Experience snowfall, valley views, and exciting hill-station activities.</p>
+              <a class="card-link" href="packages.html">View Packages <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="travel-card destination-card">
+            <div class="destination-image">
+              <img src="./image/agra.jpeg" alt="Agra Taj Mahal destination">
+              <span class="destination-badge">Heritage</span>
+            </div>
+            <div class="card-content">
+              <div class="destination-meta">
+                <span>Best time: Oct – Mar</span>
+                <span>2–4 days</span>
+              </div>
+              <h3>Agra</h3>
+              <p>Visit the Taj Mahal and explore Mughal architecture and local culture.</p>
+              <a class="card-link" href="packages.html">View Packages <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-band">
+          <div>
+            <p class="eyebrow">Need help choosing?</p>
+            <h2>Not sure where to go?</h2>
+            <p>Tell us your travel style and budget — we will help you pick the right destination.</p>
+          </div>
+          <a class="btn btn-light" href="contact.html">Get Recommendations</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2026 ChaloChale Travel App | Designed for easy trip planning
+  </footer>
+
+  <script src="JS/script.js" defer></script>
+</body>
+</html>

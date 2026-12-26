@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your ChaloChale account to book trips and manage travel plans.">
+  <meta name="theme-color" content="#0f766e">
+  <title>Sign Up | ChaloChale</title>
+  <link rel="stylesheet" href="CSS/SignUp.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ChaloChale home">
+        <img class="brand-logo" src="./image/logo.png" alt="">
+        <span class="brand-name">Chalo<span>Chale</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-extra">
+          <form class="search-form" role="search" action="destinations.html" method="get">
+            <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="auth-actions">
+            <a class="btn btn-secondary" href="login.html">Login</a>
+            <a class="btn btn-primary" href="SignUp.html">Sign Up</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="auth-section" aria-labelledby="signupTitle">
+      <div class="container auth-grid">
+        <div class="auth-intro">
+          <div class="auth-intro-bg" aria-hidden="true">
+            <img src="./image/travel2.jpeg" alt="">
+          </div>
+          <div class="auth-intro-shade" aria-hidden="true"></div>
+          <div class="auth-intro-content">
+            <p class="eyebrow">Join ChaloChale</p>
+            <h1 id="signupTitle">Create your travel account</h1>
+            <p>Sign up to save trips, book faster, and get personalized travel recommendations.</p>
+            <ul class="auth-points">
+              <li>Save favorite destinations</li>
+              <li>Faster booking experience</li>
+              <li>Exclusive travel offers</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="auth-card">
+          <div class="auth-card-header">
+            <p class="eyebrow">Create account</p>
+            <h2>Sign Up</h2>
+            <p class="auth-subtitle">Fill your details to get started.</p>
+          </div>
+
+          <form class="auth-form" id="signUpForm">
+            <div class="form-group">
+              <label for="signUpFullName">Full Name</label>
+              <input id="signUpFullName" name="fullName" type="text" autocomplete="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="signUpEmail">Email Address</label>
+              <input id="signUpEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+              <small class="form-hint">We'll use this email for booking updates.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="signUpPassword">Password</label>
+              <input id="signUpPassword" name="password" type="password" autocomplete="new-password" placeholder="Create a password" required>
+            </div>
+
+            <div class="form-group">
+              <label for="signUpConfirmPassword">Confirm Password</label>
+              <input id="signUpConfirmPassword" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Confirm your password" required>
+              <p class="form-error" id="signUpError" hidden>Passwords do not match.</p>
+            </div>
+
+            <div class="form-row">
+              <label class="checkbox-field">
+                <input id="signUpTerms" name="terms" type="checkbox" required>
+                I agree to the terms and privacy policy
+              </label>
+            </div>
+
+            <button class="btn btn-primary auth-submit" type="submit">Sign Up</button>
+          </form>
+
+          <p class="auth-switch" id="signUpSwitch">Already have an account? <a href="login.html">Sign In</a></p>
+
+          <div class="auth-success" id="signUpSuccess" hidden>
+            <div class="success-mark" aria-hidden="true">✓</div>
+            <h3>Account created</h3>
+            <p>Your ChaloChale account is ready. This is a demo signup, so no real account was created.</p>
+            <a class="btn btn-primary" href="login.html">Go to Login</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2026 ChaloChale Travel App | Designed for easy trip planning
+  </footer>
+
+  <script src="JS/script.js" defer></script>
+</body>
+</html>

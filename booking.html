@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book your ChaloChale trip by submitting your travel details and requirements.">
+  <meta name="theme-color" content="#0f766e">
+  <title>Booking | ChaloChale</title>
+  <link rel="stylesheet" href="CSS/booking.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ChaloChale home">
+        <img class="brand-logo" src="./image/logo.png" alt="">
+        <span class="brand-name">Chalo<span>Chale</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html" class="active" aria-current="page">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-extra">
+          <form class="search-form" role="search" action="destinations.html" method="get">
+            <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="auth-actions">
+            <a class="btn btn-secondary" href="login.html">Login</a>
+            <a class="btn btn-primary" href="SignUp.html">Sign Up</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="bookingTitle">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="./image/travel1.jpg" alt="">
+      </div>
+      <div class="page-hero-shade" aria-hidden="true"></div>
+      <div class="container page-hero-content">
+        <p class="eyebrow">Plan your trip</p>
+        <h1 id="bookingTitle">Travel Booking Form</h1>
+        <p class="page-hero-text">Fill the form and submit your travel request — our team will confirm your trip.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="packages.html">View Packages</a>
+          <a class="btn btn-outline-light" href="destinations.html">Explore Destinations</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" aria-labelledby="bookingFormTitle">
+      <div class="container">
+        <div class="booking-card">
+          <div class="booking-card-header">
+            <p class="eyebrow">Booking request</p>
+            <h2 id="bookingFormTitle">Book Your Trip</h2>
+            <p class="booking-subtitle">Share your travel details and we will help you plan the perfect trip.</p>
+          </div>
+
+          <form class="booking-form" id="bookingPageForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="bookingFullName">Full Name</label>
+                <input id="bookingFullName" name="fullName" type="text" autocomplete="name" placeholder="Enter your name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingEmail">Email</label>
+                <input id="bookingEmail" name="email" type="email" autocomplete="email" placeholder="Enter your email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingDestination">Select Destination</label>
+                <select id="bookingDestination" name="destination" required>
+                  <option value="goa" selected>Goa</option>
+                  <option value="manali">Manali</option>
+                  <option value="agra">Agra</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingDate">Travel Date</label>
+                <input id="bookingDate" name="travelDate" type="date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingGuests">Number of People</label>
+                <input id="bookingGuests" name="guests" type="number" min="1" placeholder="Enter number of people" required>
+              </div>
+
+              <div class="form-group">
+                <label for="bookingPackage">Preferred Package</label>
+                <select id="bookingPackage" name="package">
+                  <option value="goa-beach" selected>Goa Beach Package</option>
+                  <option value="manali-adventure">Manali Adventure Package</option>
+                  <option value="agra-taj">Agra Taj Mahal Package</option>
+                  <option value="custom">Custom Package</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="bookingMessage">Message / Requirement</label>
+                <textarea id="bookingMessage" name="message" rows="5" placeholder="Enter any travel requirement"></textarea>
+              </div>
+            </div>
+
+            <div class="booking-actions">
+              <button class="btn btn-primary" type="submit" id="bookingPageSubmit">Submit Booking Request</button>
+            </div>
+          </form>
+
+          <div class="booking-success" id="bookingPageSuccess" hidden>
+            <div class="success-mark" aria-hidden="true">✓</div>
+            <h3>Booking request received</h3>
+            <p>Thanks! We will contact you shortly to confirm your trip.</p>
+            <button class="btn btn-secondary" type="button" id="bookingPageReset">Book Another Trip</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © 2026 ChaloChale Travel App | Designed for easy trip planning
+  </footer>
+
+  <script src="JS/script.js" defer></script>
+</body>
+</html>

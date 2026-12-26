@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare ChaloChale travel packages for Goa, Manali, and Agra, then book your trip online.">
+  <meta name="theme-color" content="#0f766e">
+  <title>Packages | ChaloChale</title>
+  <link rel="stylesheet" href="CSS/packages.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ChaloChale home">
+        <img class="brand-logo" src="./image/logo.png" alt="">
+        <span class="brand-name">Chalo<span>Chale</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html" class="active" aria-current="page">Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>=
+
+        <div class="nav-extra">
+          <form class="search-form" role="search" action="destinations.html" method="get">
+            <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="auth-actions">
+            <a class="btn btn-secondary" href="login.html">Login</a>
+            <a class="btn btn-primary" href="SignUp.html">Sign Up</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" aria-labelledby="packagesTitle">
+      <div class="page-hero-bg" aria-hidden="true">
+        <img src="./image/travel2.jpeg" alt="">
+      </div>
+      <div class="page-hero-shade" aria-hidden="true"></div>
+      <div class="container page-hero-content">
+        <p class="eyebrow">Handpicked trips</p>
+        <h1 id="packagesTitle">Travel Packages</h1>
+        <p class="page-hero-text">Choose your perfect travel plan at the best price, with simple booking and travel support.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="destinations.html">Explore Destinations</a>
+          <a class="btn btn-outline-light" href="booking.html">Plan My Trip</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages-section" aria-labelledby="featuredPackagesTitle">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Ready to book</p>
+          <h2 id="featuredPackagesTitle">Featured Packages</h2>
+          <p class="section-subtitle">Select a package and send a booking request in seconds.</p>
+        </div>
+
+        <div class="package-grid">
+          <article class="travel-card package-card">
+            <img src="./image/goa.jpeg" alt="Goa beach package">
+            <div class="card-content">
+              <div class="package-meta">
+                <span>5 Days / 4 Nights</span>
+                <span class="package-badge">Beach</span>
+              </div>
+              <h3>Goa Beach Package</h3>
+              <p>Relax by the beach, explore markets, and enjoy vibrant nightlife.</p>
+              <div class="package-footer">
+                <div class="price">
+                  <span>Starting from</span>
+                  <strong>₹15,999</strong>
+                </div>
+                <button class="btn btn-primary" type="button" data-open-booking data-package="Goa Beach Package" data-destination="goa">Book Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="travel-card package-card">
+            <img src="./image/manali.jpg" alt="Manali adventure package">
+            <div class="card-content">
+              <div class="package-meta">
+                <span>6 Days / 5 Nights</span>
+                <span class="package-badge">Adventure</span>
+              </div>
+              <h3>Manali Adventure Package</h3>
+              <p>Snowy landscapes, valley views, and exciting hill-station activities.</p>
+              <div class="package-footer">
+                <div class="price">
+                  <span>Starting from</span>
+                  <strong>₹18,499</strong>
+                </div>
+                <button class="btn btn-primary" type="button" data-open-booking data-package="Manali Adventure Package" data-destination="manali">Book Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="travel-card package-card">
+            <img src="./image/agra.jpeg" alt="Agra heritage package">
+            <div class="card-content">
+              <div class="package-meta">
+                <span>4 Days / 3 Nights</span>
+                <span class="package-badge">Heritage</span>
+              </div>
+              <h3>Agra Taj Mahal Package</h3>
+              <p>Experience Mughal history, local culture, and iconic monuments.</p>
+              <div class="package-footer">
+                <div class="price">
+                  <span>Starting from</span>
+                  <strong>₹12,999</strong>
+                </div>
+                <button class="btn btn-primary" type="button" data-open-booking data-package="Agra Taj Mahal Package" data-destination="agra">Book Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-booking></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-describedby="bookingModalSubtitle">
+      <form class="booking-form" id="bookingForm">
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow">Booking request</p>
+            <h2 id="bookingModalTitle">Book Your Trip</h2>
+            <p class="modal-subtitle">Selected package: <strong id="selectedPackage">Goa Beach Package</strong></p>
+          </div>
+          <button class="icon-btn" type="button" data-close-booking aria-label="Close booking form">×</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">Email</label>
+              <input id="userEmail" name="email" type="email" autocomplete="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="destination">Select Destination</label>
+              <select id="destination" name="destination" required>
+                <option value="goa" selected>Goa</option>
+                <option value="manali">Manali</option>
+                <option value="agra">Agra</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="travelDate">Travel Date</label>
+              <input id="travelDate" name="travelDate" type="date" required>
+            </div>
+
+            <div class="form-group">
+              <label for="guests">Number of People</label>
+              <input id="guests" name="guests" type="number" min="1" placeholder="Enter number of people" required>
+            </div>
+
+            <div class="form-group full">
+              <label for="message">Message / Requirement</label>
+              <textarea id="message" name="message" rows="4" placeholder="Enter any travel requirement"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-secondary" type="button" data-close-booking>Cancel</button>
+          <button class="btn btn-primary" type="submit" id="bookingSubmit">Submit Booking Request</button>
+        </div>
+      </form>
+
+      <div class="booking-success" id="bookingSuccess" hidden>
+        <div class="success-mark" aria-hidden="true">✓</div>
+        <h3>Booking request received</h3>
+        <p>Thanks! We will contact you shortly to confirm your trip.</p>
+        <button class="btn btn-primary" type="button" data-close-booking>Done</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    © 2026 ChaloChale Travel App | Designed for easy trip planning
+  </footer>
+
+  <script src="JS/script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ChaloChale helps you discover destinations, compare travel packages, and book your next trip.">
+  <meta name="theme-color" content="#0f766e">
+  <title>ChaloChale | Travel Packages &amp; Destinations</title>
+  <link rel="stylesheet" href="CSS/index.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="ChaloChale home">
+        <img class="brand-logo" src="./image/logo.png" alt="">
+        <span class="brand-name">Chalo<span>Chale</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-extra">
+          <form class="search-form" role="search" action="destinations.html" method="get">
+            <input type="search" name="q" placeholder="Search destinations" aria-label="Search destinations">
+            <button type="submit">Search</button>
+          </form>
+
+          <div class="auth-actions">
+            <a class="btn btn-secondary" href="login.html">Login</a>
+            <a class="btn btn-primary" href="SignUp.html">Sign Up</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Featured travel experiences">
+      <div class="carousel" data-carousel>
+        <div class="carousel-track" data-carousel-track>
+          <article class="carousel-slide is-active" data-slide>
+            <img src="./travelapp.webp" alt="Scenic travel destination in India">
+            <div class="carousel-shade" aria-hidden="true"></div>
+            <div class="container slide-content">
+              <p class="eyebrow">Nature &amp; Adventure</p>
+              <h1>Find Your Next Adventure</h1>
+              <p class="slide-text">Discover trekking, hiking, and nature escape packages across India.</p>
+              <div class="slide-actions">
+                <a class="btn btn-light" href="packages.html">Explore Packages</a>
+                <a class="btn btn-outline-light" href="destinations.html">View Destinations</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="carousel-slide" data-slide>
+            <img src="./image/travel1.jpg" alt="Mountain travel experience">
+            <div class="carousel-shade" aria-hidden="true"></div>
+            <div class="container slide-content">
+              <p class="eyebrow">Hills &amp; Snow</p>
+              <h1>Escape to the Mountains</h1>
+              <p class="slide-text">Plan hill station trips with comfortable stays and guided experiences.</p>
+              <div class="slide-actions">
+                <a class="btn btn-light" href="destinations.html">See Destinations</a>
+                <a class="btn btn-outline-light" href="booking.html">Start Booking</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="carousel-slide" data-slide>
+            <img src="./image/travel3.avif" alt="Heritage travel destination">
+            <div class="carousel-shade" aria-hidden="true"></div>
+            <div class="container slide-content">
+              <p class="eyebrow">Heritage &amp; Culture</p>
+              <h1>Explore Iconic Places</h1>
+              <p class="slide-text">Visit famous landmarks and culture-rich cities with easy booking.</p>
+              <div class="slide-actions">
+                <a class="btn btn-light" href="packages.html">Browse Packages</a>
+                <a class="btn btn-outline-light" href="contact.html">Get Help</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <button class="carousel-control carousel-control-prev" type="button" data-carousel-prev aria-label="Previous slide">‹</button>
+        <button class="carousel-control carousel-control-next" type="button" data-carousel-next aria-label="Next slide">›</button>
+
+        <div class="carousel-dots" aria-label="Choose slide">
+          <button type="button" class="is-active" data-carousel-dot aria-label="Go to slide 1"></button>
+          <button type="button" data-carousel-dot aria-label="Go to slide 2"></button>
+          <button type="button" data-carousel-dot aria-label="Go to slide 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="why-us">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Why travel with us</p>
+          <h2>Why Choose ChaloChale?</h2>
+          <p class="section-subtitle">Simple booking, reliable stays, and support throughout your trip.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="16" rx="2"></rect>
+                <path d="M3 10h18"></path>
+                <path d="M8 3v4"></path>
+                <path d="M16 3v4"></path>
+              </svg>
+            </div>
+            <h3>Easy Booking</h3>
+            <p>Book travel packages quickly with our simple booking system.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"></path>
+                <path d="M3 18h18"></path>
+                <path d="M7 10V8a5 5 0 0 1 10 0v2"></path>
+              </svg>
+            </div>
+            <h3>Best Stays</h3>
+            <p>We provide comfortable hotel stays at affordable prices.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 13a8 8 0 0 1 16 0"></path>
+                <path d="M4 13v3a2 2 0 0 0 2 2h1v-6H6a2 2 0 0 0-2 1z"></path>
+                <path d="M20 13v3a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 1z"></path>
+                <path d="M19 18v2"></path>
+                <path d="M5 18v2"></path>
+              </svg>
+            </div>
+            <h3>24/7 Support</h3>
+            <p>Our travel support team is available anytime for assistance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section destinations-section">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Top places</p>
+          <h2>Popular Destinations</h2>
+          <p class="section-subtitle">Explore beach escapes, hill stations, and heritage cities.</p>
+        </div>
+
+        <div class="card-grid destination-grid">
+          <article class="travel-card destination-card">
+            <img src="./image/goa.jpeg" alt="Goa beach destination">
+            <div class="card-content">
+              <h3>Goa</h3>
+              <p>Enjoy beaches and nightlife with affordable packages.</p>
+              <a class="card-link" href="destinations.html">Explore Goa <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="travel-card destination-card">
+            <img src="./image/manali.jpg" alt="Manali mountain destination">
+            <div class="card-content">
+              <h3>Manali</h3>
+              <p>Adventure and snowfall experience in Himachal Pradesh.</p>
+              <a class="card-link" href="destinations.html">Explore Manali <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="travel-card destination-card">
+            <img src="./image/agra.jpeg" alt="Agra Taj Mahal destination">
+            <div class="card-content">
+              <h3>Agra</h3>
+              <p>Visit Taj Mahal and explore Mughal architecture.</p>
+              <a class="card-link" href="destinations.html">Explore Agra <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages-section" id="packages">
+      <div class="container">
+        <div class="section-heading center">
+          <p class="eyebrow">Handpicked trips</p>
+          <h2>Featured Packages</h2>
+          <p class="section-subtitle">Choose a package and send a booking request in seconds.</p>
+        </div>
+
+        <div class="card-grid package-grid">
+          <article class="travel-card package-card">
+            <img src="./image/goa.jpeg" alt="Goa beach package">
+            <div class="card-content">
+              <div class="package-meta">
+                <span>5 Days / 4 Nights</span>
+                <span class="package-badge">Beach</span>
+              </div>
+              <h3>Goa Beach Package</h3>
+              <p>Relax by the beach, explore markets, and enjoy vibrant nightlife.</p>
+              <div class="package-footer">
+                <div class="price">
+                  <span>Starting from</span>
+                  <strong>₹15,999</strong>
+                </div>
+                <button class="btn btn-primary" type="button" data-open-booking data-package="Goa Beach Package" data-destination="goa">Book Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="travel-card package-card">
+            <img src="./image/manali.jpg" alt="Manali adventure package">
+            <div class="card-content">
+              <div class="package-meta">
+                <span>6 Days / 5 Nights</span>
+                <span class="package-badge">Adventure</span>
+              </div>
+              <h3>Manali Adventure Package</h3>
+              <p>Snowy landscapes, valley views, and exciting hill-station activities.</p>
+              <div class="package-footer">
+                <div class="price">
+                  <span>Starting from</span>
+                  <strong>₹18,499</strong>
+                </div>
+                <button class="btn btn-primary" type="button" data-open-booking data-package="Manali Adventure Package" data-destination="manali">Book Now</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="travel-card package-card">
+            <img src="./image/agra.jpeg" alt="Agra heritage package">
+            <div class="card-content">
+              <div class="package-meta">
+                <span>4 Days / 3 Nights</span>
+                <span class="package-badge">Heritage</span>
+              </div>
+              <h3>Agra Taj Mahal Package</h3>
+              <p>Experience Mughal history, local culture, and iconic monuments.</p>
+              <div class="package-footer">
+                <div class="price">
+                  <span>Starting from</span>
+                  <strong>₹12,999</strong>
+                </div>
+                <button class="btn btn-primary" type="button" data-open-booking data-package="Agra Taj Mahal Package" data-destination="agra">Book Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-booking></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-describedby="bookingModalSubtitle">
+      <form class="booking-form" id="bookingForm">
+        <div class="modal-header">
+          <div>
+            <p class="eyebrow">Booking request</p>
+            <h2 id="bookingModalTitle">Book Your Trip</h2>
+            <p class="modal-subtitle">Selected package: <strong id="selectedPackage">Goa Beach Package</strong></p>
+          </div>
+          <button class="icon-btn" type="button" data-close-booking aria-label="Close booking form">×</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input id="fullName" name="fullName" type="text" autocomplete="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">Email</label>
+              <input id="userEmail" name="email" type="email" autocomplete="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="destination">Select Destination</label>
+              <select id="destination" name="destination" required>
+                <option value="goa" selected>Goa</option>
+                <option value="manali">Manali</option>
+                <option value="agra">Agra</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="travelDate">Travel Date</label>
+              <input id="travelDate" name="travelDate" type="date" required>
+            </div>
+
+            <div class="form-group">
+              <label for="guests">Number of People</label>
+              <input id="guests" name="guests" type="number" min="1" placeholder="Enter number of people" required>
+            </div>
+
+            <div class="form-group full">
+              <label for="message">Message / Requirement</label>
+              <textarea id="message" name="message" rows="4" placeholder="Enter any travel requirement"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button class="btn btn-secondary" type="button" data-close-booking>Cancel</button>
+          <button class="btn btn-primary" type="submit" id="bookingSubmit">Submit Booking Request</button>
+        </div>
+      </form>
+
+      <div class="booking-success" id="bookingSuccess" hidden>
+        <div class="success-mark" aria-hidden="true">✓</div>
+        <h3>Booking request received</h3>
+        <p>Thanks! We will contact you shortly to confirm your trip.</p>
+        <button class="btn btn-primary" type="button" data-close-booking>Done</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    © 2026 ChaloChale Travel App | Designed for easy trip planning
+  </footer>
+
+  <script src="JS/script.js" defer></script>
+</body>
+</html>
